@@ -3,7 +3,15 @@
     "allow": [
       "Bash(ddev config --project-type=php --project-name=shadcn)",
       "Bash(ddev stop --unlist shadcn)",
-      "Bash(ddev start)"
+      "Bash(ddev start)",
+      "Bash(ddev exec npm create vite@latest . -- --template react-ts)",
+      "Bash(ddev exec bash -c \"cd /tmp && npm create vite@latest shadcn-temp -- --template react-ts && cp -r /tmp/shadcn-temp/* /var/www/html/ && cp /tmp/shadcn-temp/.gitignore /var/www/html/.gitignore 2>/dev/null; rm -rf /tmp/shadcn-temp\")",
+      "Bash(ddev exec npm install)",
+      "Bash(ddev exec npx shadcn@latest init -d)",
+      "Bash(ddev exec npm install tailwindcss @tailwindcss/vite)",
+      "Bash(ddev exec npx shadcn@latest add button -y)",
+      "Bash(ddev exec timeout 10 npm run dev)",
+      "Bash(echo \"exit: $?\")"
     ]
   }
 }
