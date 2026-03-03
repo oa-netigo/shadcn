@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ddev config --project-type=php --project-name=shadcn)",
+      "Bash(ddev stop --unlist shadcn)",
+      "Bash(ddev start)"
+    ]
+  }
+}
