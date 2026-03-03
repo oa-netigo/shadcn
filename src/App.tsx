@@ -1,10 +1,10 @@
 import { TooltipProvider } from "@/components/ui/tooltip"
-import Page from "@/app/dashboard/page"
+import ContactPage from "@/app/contact/page"
 
 function App() {
   return (
     <TooltipProvider>
-      <Page />
+      <ContactPage />
     </TooltipProvider>
   )
 }
